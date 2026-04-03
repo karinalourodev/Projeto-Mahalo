@@ -1,0 +1,264 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #e67e22;
+}
+
+header {
+  margin: 0;
+  padding: 10px;
+  display: flex;
+  justify-content: flex-end; /* joga o conteúdo para a direita */
+  align-items: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+  color: #e67e22;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+nav a {
+  color: #f39c12;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease; /* tempo e suavidade da transição */
+}
+
+nav a:hover {
+  color: #e67e22; /* cor ao passar o mouse */
+}
+
+.hero {
+  width: 100%;
+  height: 100vh; /* altura da tela inteira */
+  overflow: visible; /* corta qualquer sobra */
+}
+
+.hero img {
+  width: 100%; /* ocupa toda a largura */
+  height: 100%; /* ocupa toda a altura da seção */
+  object-fit: cover; /* ajusta proporcionalmente sem distorcer */
+}
+
+section {
+  padding: 0px 0px;
+  text-align: center;
+  background: #ffffff; /* cor de fundo suave */
+}
+
+section#about h2 {
+  color: #e67e22;
+  margin: 20px 0;
+  text-align: center; /* título centralizado */
+  font-weight: bold;
+  font-size: 40px;
+}
+
+section#about p {
+  color: #e67e22;
+  max-width: 100%; /* ocupa toda a largura */
+  margin: 10px 0; /* margens superior e inferior apenas */
+  text-align: justify; /* texto justificado */
+  font-size: 30px;
+  padding: 0 50px;
+}
+
+#artists {
+  padding: 60px 20px;
+  text-align: center;
+  background-image: url("./assets/fundo.png"); /* CORRETO */
+  background-size: cover; /* faz a imagem cobrir toda a área */
+  background-position: center; /* centraliza a textura */
+  background-repeat: no-repeat; /* evita repetição */
+}
+
+#artists h2 {
+  color: #e67e22; /* usa a paleta */
+  font-size: 2rem;
+  font-size: 40px;
+}
+
+.artist {
+  display: inline-block;
+  text-align: center;
+  margin: 20px;
+}
+
+.artist h3 {
+  margin-bottom: 15px;
+  font-size: 1.5rem;
+  color: #e67e22;
+  font-size: 40px;
+}
+
+.artist img {
+  width: 300px; /* tamanho da foto */
+  height: 300px;
+  object-fit: cover; /* ajusta sem distorcer */
+  border-radius: 50%; /* deixa a foto redonda */
+  border: 4px solid #e67e22; /* borda destacada */
+  transition: transform 0.3s ease;
+}
+
+.artist img:hover {
+  transform: scale(1.05); /* efeito de zoom ao passar o mouse */
+}
+#gallery h2 {
+  font-size: 40px;
+}
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  grid-template-columns: repeat(3, 1fr); /* sempre 3 colunas */
+}
+
+.gallery-grid img {
+  aspect-ratio: 4/3; /* define proporção */
+  width: 100%;
+  object-fit: cover; /* cobre todo o espaço */
+  border-radius: 8px;
+}
+
+.gallery-grid img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+form input,
+form textarea,
+form button {
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+}
+
+form button {
+  background: #e67e22;
+  color: #fff;
+  cursor: pointer;
+}
+
+footer {
+  background: #ffffff;
+  padding: 20px;
+  text-align: center;
+}
+#contact {
+  background-image: url("./assets/fundo.png"); /* CORRETO */
+  background-size: cover; /* faz a imagem cobrir toda a área */
+  background-position: center; /* centraliza a textura */
+  background-repeat: no-repeat; /* evita repetição */
+  margin-top: 20px;
+}
+
+footer {
+  background: #ffffff;
+  color: #e67e22;
+  text-align: center;
+  padding: 20px;
+}
+
+.social-icons {
+  margin-bottom: 10px;
+}
+
+.social-icons a {
+  margin: 0 10px;
+  font-size: 1.8rem;
+  text-decoration: none;
+}
+
+.social-icons .fa-instagram {
+  color: #e67e22; /* cor oficial do Instagram */
+}
+
+.social-icons .fa-whatsapp {
+  color: #25d366; /* cor oficial do WhatsApp */
+}
+
+.social-icons a:hover {
+  opacity: 0.8; /* efeito suave ao passar o mouse */
+}
+/* Ajustes específicos para telas de 390px de largura (iPhone 12 Pro) */
+@media (max-width: 390px) {
+  header {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  nav ul {
+    flex-direction: row; /* mantém horizontal */
+    flex-wrap: wrap; /* quebra linha se não couber */
+    justify-content: center;
+    gap: 8px;
+  }
+
+  nav a {
+    font-size: 14px; /* reduz fonte para caber melhor */
+  }
+
+  .hero {
+    height: auto; /* deixa a altura se adaptar */
+  }
+
+  .hero img {
+    width: 100%;
+    height: auto;
+    object-fit: contain; /* mostra a imagem inteira sem cortar */
+    max-height: 844px; /* limita à altura da tela */
+  }
+
+  section#about h2 {
+    font-size: 22px;
+  }
+
+  section#about p {
+    font-size: 14px;
+    padding: 0 10px;
+  }
+
+  .artist img {
+    width: 140px;
+    height: 140px;
+  }
+  #artists h2 {
+    font-size: 20px;
+  }
+  .artist h3 {
+    font-size: 20px;
+  }
+  #gallery h2 {
+    font-size: 20px;
+  }
+  .gallery-grid {
+    grid-template-columns: 1fr; /* apenas 1 coluna */
+  }
+
+  form {
+    width: 100%;
+  }
+}
