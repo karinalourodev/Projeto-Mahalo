@@ -203,7 +203,7 @@ footer {
   opacity: 0.8; /* efeito suave ao passar o mouse */
 }
 /* Ajustes específicos para telas de 390px de largura (iPhone 12 Pro) */
-@media (max-width: 390px) {
+@media (max-width: 480px) {
   header {
     flex-direction: column;
     align-items: center;
